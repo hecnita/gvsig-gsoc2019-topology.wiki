@@ -24,3 +24,18 @@ May 6, 2019 - May 27, 2019 (Community Bonding Period)
 * Installation gvsig application and the necessary packages
 * Set up repository and wiki page for my project
 * Introduce myself and my project in Mailing Lists (OsGeo-GSoC and dev gvSIG)
+
+May 27, 2019 - June 24, 2019 (Coding Period)
+* Rule "Must be disjoint" and actions coding
+* Rule's test and optimization
+* Submit Phase 1 evaluations
+
+June 24, 2019 - July 28, 2019 (Coding Period)
+* Rule "Must not have dangles" and actions coding
+* Rule's test and optimization
+* Submit Phase 2 evaluations
+
+July 28, 2019 - September 01, 2019 (Coding Period)
+* Rule "Must be larger than cluster tolerance" and actions coding
+* Rule's test and optimization
+* Submit final work product and final mentor evaluations
