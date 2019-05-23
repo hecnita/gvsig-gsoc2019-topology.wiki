@@ -6,6 +6,8 @@ Welcome to the gvsig-gsoc2019-topology wiki!
 * Mentors
 * Brief Description of the idea
 * Timeline
+* Installation gvSIG desktop
+* Author
 
 ### Proposal
 The proposed proposal can be seen [Project proposal GSoc 2019](https://docs.google.com/document/d/1jLIkcPl5_YxD2wY8ozNhmcVakCdVKx86Rikssx8SOBQ/edit?usp=sharing)
@@ -39,3 +41,8 @@ July 28, 2019 - September 01, 2019 (Coding Period)
 * Rule "Must be larger than cluster tolerance" and actions coding
 * Rule's test and optimization
 * Submit final work product and final mentor evaluations
+
+### Installation gvSIG desktop
+[gvSIG 2.4](http://www.gvsig.com/es/productos/gvsig-desktop/descargas)
+### Author
+Héctor Tundidor Hernández
