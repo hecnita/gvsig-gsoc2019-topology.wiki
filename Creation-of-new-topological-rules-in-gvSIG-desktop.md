@@ -83,4 +83,34 @@ Twitter account: @H_ector323
 Link repository: https://github.com/hecnita/gvsig-gsoc2019-topology
 
 ### Bonding period report
-### Coding period weekly reports
+### Coding period weekly reports(May 27th - August 26th)
+  * First evaluation period
+    * Week 1 (May 27th - June 2nd)
+      * Topological rule: Must be disjoint
+      * Define the necessary actions or solutions
+      * Implement code
+      * Weekly report 1
+    * Week 2 (June 3rd - June 9th)
+      * Topological rule: Must be disjoint
+      * Define the necessary actions or solutions
+      * Implement code
+      * Weekly report 2
+    * Week 3 (June 10th - June 16th)
+      * Rule´s test, debug and optimization
+      * Document the rule, actions and code created
+      * Weekly report 3
+    * Week 4 (June 17th - June 23rd)
+      * Rule´s test, debug and optimization
+      * Document the rule, actions and code created
+      * Weekly report 4
+  * Second evaluation period
+    * Week 5 (June 24th - June 30th) --> **_Phase 1 evaluations_**
+    * Week 6 (July 1st - July 7th)
+    * Week 7 (July 8th - July 14th)
+    * Week 8 (July 15th - July 21st)
+  * Third evaluation period
+    * Week 9 (July 22nd - July 28th) --> **_Phase 2 evaluations_**
+    * Week 10 (July 29th - August 4th)
+    * Week 11 (August 5th - August 11th)
+    * Week 12 (August 12th - August 18th)
+    * Week 13 (August 19th - August 25th) --> **_Final work product_ and _Final mentor evaluation_**
