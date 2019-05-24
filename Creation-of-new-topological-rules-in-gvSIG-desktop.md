@@ -9,13 +9,15 @@ Welcome to the gvsig-gsoc2019-topology wiki!
 * Installation gvSIG desktop
 * Scripting developer guide
 * Author
+* Bonding period report
+* Coding period weekly reports
 
 ### Proposal
 The proposed proposal can be seen [Project proposal GSoc 2019](https://docs.google.com/document/d/1jLIkcPl5_YxD2wY8ozNhmcVakCdVKx86Rikssx8SOBQ/edit?usp=sharing)
 ### Mentors
-1st mentor Óscar Martínez
+1st mentor: Óscar Martínez
 
-2st mentor Alfred de Jager
+2st mentor: Alfred de Jager
 ### Brief description of idea
 The project consists of the creation of three new topological rules in the gvSIG desktop toolbox. These rules are '' Must be disjoint '', "Must not have dangles" and "Must be larger than cluster tolerance" that will help to verify the integrity of the spatial information, validate the representations and correct possible errors of the point, linear and poligonal geometries. Definitely, ensure the quality of geographic data with open source software.
 ### Timeline
@@ -55,3 +57,6 @@ Héctor Tundidor Hernández
 Twitter account: @H_ector323
 
 Link repository: https://github.com/hecnita/gvsig-gsoc2019-topology
+
+### Bonding period report
+### Coding period weekly reports
