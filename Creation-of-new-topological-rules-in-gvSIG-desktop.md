@@ -3,14 +3,14 @@
 The project consists of the creation of three new topological rules in the gvSIG desktop toolbox. These rules are '' Must be disjoint '', "Must not have dangles" and "Must be larger than cluster tolerance" that will help to verify the integrity of the spatial information, validate the representations and correct possible errors of the point, linear and poligonal geometries. Definitely, ensure the quality of geographic data with open source software.
 ### Table of Contents
 * Project proposal
-* Mentors
-* Brief Description of the idea
-* State of the project before GSoC
-* The addition that the project will bring to the software
-* Timeline
+  * Brief Description of the idea
+  * State of the project before GSoC
+  * The addition that the project will bring to the software
+  * Timeline
 * Installation gvSIG desktop
 * Scripting developer guide
 * Author
+* Mentors
 * Bonding period report
 * Coding period weekly reports (May 27th - August 26th)
   * First evaluation period
@@ -30,12 +30,11 @@ The project consists of the creation of three new topological rules in the gvSIG
     * Week 12 (August 12th - August 18th)
     * Week 13 (August 19th - August 25th) --> **_Final work product_ and _Final mentor evaluation_**
 
-### Proposal
-The proposed proposal can be seen [Project proposal GSoc 2019](https://docs.google.com/document/d/1jLIkcPl5_YxD2wY8ozNhmcVakCdVKx86Rikssx8SOBQ/edit?usp=sharing)
-### Mentors
-1st mentor: _Óscar Martínez_
+***
 
-2st mentor: _Alfred de Jager_
+### Project proposal
+
+***
 ### Brief description of idea
 The mathematical foundations covered by the topology are essential in Geographic Information Systems (GIS) to, among other aspects, verify the integrity of spatial information, validate representations and correct possible errors. In this sense, my project will focus on the study and analysis of different topological rules and the appropiate actions in each one of them for its execution as well as its implementation and optimization in the toolbox with some topological functionalities that gvSIG desktop already provides for ensure the quality of geometric data.
 
@@ -79,6 +78,11 @@ July 28, 2019 - September 01, 2019 (Coding Period)
 Héctor Tundidor Hernández
 
 Twitter account: @H_ector323
+
+### Mentors
+1st mentor: _Óscar Martínez_
+
+2st mentor: _Alfred de Jager_
 
 Link repository: https://github.com/hecnita/gvsig-gsoc2019-topology
 
