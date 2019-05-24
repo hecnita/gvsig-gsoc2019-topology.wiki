@@ -122,12 +122,12 @@ Héctor Tundidor Hernández
 
 Twitter account: @H_ector323
 
+Link repository: https://github.com/hecnita/gvsig-gsoc2019-topology
+
 ### Mentors
 1st mentor: _Óscar Martínez_
 
 2st mentor: _Alfred de Jager_
-
-Link repository: https://github.com/hecnita/gvsig-gsoc2019-topology
 
 ### Bonding period report (May 6th, 2019 - May 26th, 2019)
 
