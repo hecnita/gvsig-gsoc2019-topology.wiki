@@ -14,23 +14,22 @@ The project consists of the creation of three new topological rules in the gvSIG
 * Author
 * Bonding period report
 * Coding period weekly reports (May 27th - August 26th)
-  * Week 1 (May 27th - June 2nd)
-  * Week 2 (June 3rd - June 9th)
-  * Week 3 (June 10th - June 16th)
-  * Week 4 (June 17th - June 23rd)
-  * Week 5 (June 24th - June 30th)
-    * Phase 1 evaluations
-  * Week 6 (July 1st - July 7th)
-  * Week 7 (July 8th - July 14th)
-  * Week 8 (July 15th - July 21st)
-  * Week 9 (July 22nd - July 28th)
-    * Phase 2 evaluations
-  * Week 10 (July 29th - August 4th)
-  * Week 11 (August 5th - August 11th)
-  * Week 12 (August 12th - August 18th)
-  * Week 13 (August 19th - August 25th)
-    * Final work product
-    * Final mentor evaluation
+  * First evaluation period
+    * Week 1 (May 27th - June 2nd)
+    * Week 2 (June 3rd - June 9th)
+    * Week 3 (June 10th - June 16th)
+    * Week 4 (June 17th - June 23rd)
+  * Second evaluation period
+    * Week 5 (June 24th - June 30th) --> **_Phase 1 evaluations_**
+    * Week 6 (July 1st - July 7th)
+    * Week 7 (July 8th - July 14th)
+    * Week 8 (July 15th - July 21st)
+  * Third evaluation period
+    * Week 9 (July 22nd - July 28th) --> **_Phase 2 evaluations_**
+    * Week 10 (July 29th - August 4th)
+    * Week 11 (August 5th - August 11th)
+    * Week 12 (August 12th - August 18th)
+    * Week 13 (August 19th - August 25th) --> **_Final work product_ and _Final mentor evaluation_**
 ### Proposal
 The proposed proposal can be seen [Project proposal GSoc 2019](https://docs.google.com/document/d/1jLIkcPl5_YxD2wY8ozNhmcVakCdVKx86Rikssx8SOBQ/edit?usp=sharing)
 ### Mentors
