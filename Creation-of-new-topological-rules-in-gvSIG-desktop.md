@@ -1,4 +1,3 @@
-Welcome to the gvsig-gsoc2019-topology wiki!
 # GSoC 2019. Creation of new topological rules in gvSIG desktop
 ### Abstract
 The project consists of the creation of three new topological rules in the gvSIG desktop toolbox. These rules are '' Must be disjoint '', "Must not have dangles" and "Must be larger than cluster tolerance" that will help to verify the integrity of the spatial information, validate the representations and correct possible errors of the point, linear and poligonal geometries. Definitely, ensure the quality of geographic data with open source software.
@@ -7,6 +6,8 @@ The project consists of the creation of three new topological rules in the gvSIG
 * Project proposal
 * Mentors
 * Brief Description of the idea
+* State of the project before GSoC
+* The addition that your project will bring to the software
 * Timeline
 * Installation gvSIG desktop
 * Scripting developer guide
@@ -24,6 +25,10 @@ The proposed proposal can be seen [Project proposal GSoc 2019](https://docs.goog
 The mathematical foundations covered by the topology are essential in Geographic Information Systems (GIS) to, among other aspects, verify the integrity of spatial information, validate representations and correct possible errors. In this sense, my project will focus on the study and analysis of different topological rules and the appropiate actions in each one of them for its execution as well as its implementation and optimization in the toolbox with some topological functionalities that gvSIG desktop already provides for ensure the quality of geometric data.
 
 In particular, I will develop three rules that cover the three possible geometric entities (point, line and polygon). For the entity ''point'', the rule known as ''Must be disjoint'' requires that the points be separated spatially from other points of the same entity class, so the overlapping points are considered to be errors. This rule is very useful so that the points do not coincide or duplicate within the same entity class as the light poles. For the "line" entity, the rule called "Must not have dangles" requires that a line entity must touch the lines of the same feature class at both ends. An end that is not connected to another line is called "Node dangle" and therefore it is considered an error. A clear example of this are the streets, although there may be exceptions in dead ends. Another rule to develop, required in topology, and that can be used for both lines and polygons entities is the rule “Must be larger than cluster tolerance”. In this norm, it is necessary that an entity does not collapse during the validation process. If the rule is violated, the original geometry remains intact.
+### State of the project before GSoC
+Currently, in gvSIG desktop, it is only posible to apply some topological rules regarding an entity that does not contain a null geometry, that each polygon of a polygon layer always contains a point in another layer and that two polygon geometries do not overlap between them. In some of these rules it is still necessary to develop the appopiate actions to be able to apply them.
+### The addition that your project will bring to the software
+With the implementation of new topological rules for vector entities in gvSIG desktop, the capabilities and functionalities of this open source appplication will be increased to validate geometric relationships, or of another nature, of geographic data and correct error derived in the generation of them.
 ### Timeline
 May 6, 2019 - May 27, 2019 (Community Bonding Period)
 * Get to know and communicate regularly my mentors through chat and email
