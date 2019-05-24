@@ -105,12 +105,43 @@ Link repository: https://github.com/hecnita/gvsig-gsoc2019-topology
       * Weekly report 4
   * Second evaluation period
     * Week 5 (June 24th - June 30th) --> **_Phase 1 evaluations_**
+      * Topological rule: Must not have dangles
+      * Define the necessary actions or solutions
+      * Implement code
+      * Weekly report 5
     * Week 6 (July 1st - July 7th)
+      * Topological rule: Must not have dangles
+      * Define the necessary actions or solutions
+      * Implement code
+      * Weekly report 6
     * Week 7 (July 8th - July 14th)
+      * Rule´s test, debug and optimization
+      * Document the rule, actions and code created
+      * Weekly report 7
     * Week 8 (July 15th - July 21st)
+      * Rule´s test, debug and optimization
+      * Document the rule, actions and code created
+      * Weekly report 8
   * Third evaluation period
     * Week 9 (July 22nd - July 28th) --> **_Phase 2 evaluations_**
+      * Topological rule: Must be larger than cluster tolerance
+      * Define the necessary actions or solutions
+      * Implement code
+      * Weekly report 9
     * Week 10 (July 29th - August 4th)
+      * Topological rule: Must be larger than cluster tolerance
+      * Define the necessary actions or solutions
+      * Implement code
+      * Weekly report 10
     * Week 11 (August 5th - August 11th)
+      * Rule´s test, debug and optimization
+      * Document the rule, actions and code created
+      * Gather all group work in one place
+      * Weekly report 11
     * Week 12 (August 12th - August 18th)
+      * Rule´s test, debug and optimization
+      * Document the rule, actions and code created
+      * Gather all group work in one place
+      * Weekly report 12
     * Week 13 (August 19th - August 25th) --> **_Final work product_ and _Final mentor evaluation_**
+      + Prueba
