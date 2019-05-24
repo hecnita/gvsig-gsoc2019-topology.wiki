@@ -50,3 +50,5 @@ July 28, 2019 - September 01, 2019 (Coding Period)
 
 ### Author
 Héctor Tundidor Hernández
+Twitter account: @H_ector323
+Link repository: https://github.com/hecnita/gvsig-gsoc2019-topology
