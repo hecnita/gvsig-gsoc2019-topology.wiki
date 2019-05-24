@@ -44,7 +44,7 @@ Currently, in gvSIG desktop, it is only posible to apply some topological rules 
 ### The addition that the project will bring to the software
 With the implementation of new topological rules for vector entities in gvSIG desktop, the capabilities and functionalities of this open source appplication will be increased to validate geometric relationships, or of another nature, of geographic data and correct error derived in the generation of them.
 ### Timeline
-May 6, 2019 - May 27, 2019 (Community Bonding Period)
+May 6, 2019 - May 27, 2019 (**_Community Bonding Period_**)
 * Get to know and communicate regularly my mentors through chat and email
 * Study and review of topological foundations
 * Study of some topological rules implemented in gvSIG (theory and code)
@@ -54,40 +54,7 @@ May 6, 2019 - May 27, 2019 (Community Bonding Period)
 * Set up repository and wiki page for my project
 * Introduce myself and my project in Mailing Lists (OsGeo-GSoC and dev gvSIG)
 
-May 27, 2019 - June 24, 2019 (Coding Period)
-* Rule "Must be disjoint" and actions coding
-* Rule's test and optimization
-* Submit Phase 1 evaluations
-
-June 24, 2019 - July 28, 2019 (Coding Period)
-* Rule "Must not have dangles" and actions coding
-* Rule's test and optimization
-* Submit Phase 2 evaluations
-
-July 28, 2019 - September 01, 2019 (Coding Period)
-* Rule "Must be larger than cluster tolerance" and actions coding
-* Rule's test and optimization
-* Submit final work product and final mentor evaluations
-
-### Installation gvSIG desktop
-[gvSIG 2.4](http://www.gvsig.com/es/productos/gvsig-desktop/descargas)
-
-### Scripting developer guide
-[Scripting documentation](http://downloads.gvsig.org/download/web/es/build/html/scripting_devel_guide/2.4/index.html)
-### Author
-Héctor Tundidor Hernández
-
-Twitter account: @H_ector323
-
-### Mentors
-1st mentor: _Óscar Martínez_
-
-2st mentor: _Alfred de Jager_
-
-Link repository: https://github.com/hecnita/gvsig-gsoc2019-topology
-
-### Bonding period report
-### Coding period weekly reports(May 27th - August 26th)
+May 27, 2019 - August 25th, 2019 (**_Coding Period_**)
   * First evaluation period
     * Week 1 (May 27th - June 2nd)
       * Topological rule: Must be disjoint
@@ -113,7 +80,7 @@ Link repository: https://github.com/hecnita/gvsig-gsoc2019-topology
       * Define the necessary actions or solutions
       * Implement code
       * Weekly report 5
-      * **_Phase 1 evaluations_**
+      * **_Submit Phase 1 evaluations_**
     * Week 6 (July 1st - July 7th)
       * Topological rule: Must not have dangles
       * Define the necessary actions or solutions
@@ -133,7 +100,7 @@ Link repository: https://github.com/hecnita/gvsig-gsoc2019-topology
       * Define the necessary actions or solutions
       * Implement code
       * Weekly report 9
-      * **_Phase 2 evaluations_**
+      * **_Submit Phase 2 evaluations_**
     * Week 10 (July 29th - August 4th)
       * Topological rule: Must be larger than cluster tolerance
       * Define the necessary actions or solutions
@@ -150,5 +117,44 @@ Link repository: https://github.com/hecnita/gvsig-gsoc2019-topology
       * Gather all group work in one place
       * Weekly report 12
     * Week 13 (August 19th - August 25th)
+      * **_Submit Final work product_ and _Final mentor evaluation_**
+
+### Installation gvSIG desktop
+[gvSIG 2.4](http://www.gvsig.com/es/productos/gvsig-desktop/descargas)
+
+### Scripting developer guide
+[Scripting documentation](http://downloads.gvsig.org/download/web/es/build/html/scripting_devel_guide/2.4/index.html)
+### Author
+Héctor Tundidor Hernández
+
+Twitter account: @H_ector323
+
+### Mentors
+1st mentor: _Óscar Martínez_
+
+2st mentor: _Alfred de Jager_
+
+Link repository: https://github.com/hecnita/gvsig-gsoc2019-topology
+
+### Bonding period report
+### Coding period weekly reports (May 27th - August 26th)
+  * First evaluation period
+    * Weekly report 1 (May 27th - June 2nd)
+    * Weekly report 2 (June 3rd - June 9th)
+    * Weekly report 3 (June 10th - June 16th)
+    * Weekly report 4 (June 17th - June 23rd)
+  * Second evaluation period
+    * Weekly report 5 (June 24th - June 30th)
+      * **_Phase 1 evaluations_**
+    * Weekly report 6 (July 1st - July 7th)
+    * Weekly report 7 (July 8th - July 14th)
+    * Weekly report 8 (July 15th - July 21st)
+  * Third evaluation period
+    * Weekly report 9 (July 22nd - July 28th)
+      * **_Phase 2 evaluations_**
+    * Weekly report 10 (July 29th - August 4th)
+    * Weekly report 11 (August 5th - August 11th)
+    * Weekly report 12 (August 12th - August 18th)
+    * Weekly report 13 (August 19th - August 25th)
       * **_Submit Final work product_ and _Final mentor evaluation_**
       
