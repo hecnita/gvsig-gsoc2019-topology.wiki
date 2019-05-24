@@ -9,8 +9,8 @@ The project consists of the creation of three new topological rules in the gvSIG
   * Timeline
 * Author
 * Mentors
-* Bonding period report
-* Coding period weekly reports (May 27th - August 26th)
+* Bonding period report (May 6th, 2019 - May 26th, 2019)
+* Coding period weekly reports (May 27th, 2019 - August 26th, 2019)
   * First evaluation period
     * Week 1 (May 27th - June 2nd)
     * Week 2 (June 3rd - June 9th)
@@ -26,7 +26,7 @@ The project consists of the creation of three new topological rules in the gvSIG
     * Week 10 (July 29th - August 4th)
     * Week 11 (August 5th - August 11th)
     * Week 12 (August 12th - August 18th)
-    * Week 13 (August 19th - August 25th) --> **_Final work product_ and _Final mentor evaluation_**
+    * Week 13 (August 19th - August 26th) --> **_Final work product_ and _Final mentor evaluation_**
 * Relevant documentation
 
 ***
@@ -53,7 +53,7 @@ May 6, 2019 - May 27, 2019 (**_Community Bonding Period_**)
 * Set up repository and wiki page for my project
 * Introduce myself and my project in Mailing Lists (OsGeo-GSoC and dev gvSIG)
 
-May 27, 2019 - August 25th, 2019 (**_Coding Period_**)
+May 27, 2019 - August 26th, 2019 (**_Coding Period_**)
   * First evaluation period
     * Week 1 (May 27th - June 2nd)
       * Topological rule: Must be disjoint
@@ -115,7 +115,7 @@ May 27, 2019 - August 25th, 2019 (**_Coding Period_**)
       * Document the rule, actions and code created
       * Gather all group work in one place
       * Weekly report 12
-    * Week 13 (August 19th - August 25th)
+    * Week 13 (August 19th - August 26th)
       * **_Submit Final work product_ and _Final mentor evaluation_**
 ### Author
 Héctor Tundidor Hernández
@@ -129,8 +129,10 @@ Twitter account: @H_ector323
 
 Link repository: https://github.com/hecnita/gvsig-gsoc2019-topology
 
-### Bonding period report
-### Coding period weekly reports (May 27th - August 26th)
+### Bonding period report (May 6th, 2019 - May 26th, 2019)
+
+Bonding period report
+### Coding period weekly reports (May 27th, 2019 - August 26th, 2019)
   * First evaluation period
     * Weekly report 1 (May 27th - June 2nd)
     * Weekly report 2 (June 3rd - June 9th)
