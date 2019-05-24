@@ -7,7 +7,7 @@ The project consists of the creation of three new topological rules in the gvSIG
 * Mentors
 * Brief Description of the idea
 * State of the project before GSoC
-* The addition that your project will bring to the software
+* The addition that the project will bring to the software
 * Timeline
 * Installation gvSIG desktop
 * Scripting developer guide
@@ -27,7 +27,7 @@ The mathematical foundations covered by the topology are essential in Geographic
 In particular, I will develop three rules that cover the three possible geometric entities (point, line and polygon). For the entity ''point'', the rule known as ''Must be disjoint'' requires that the points be separated spatially from other points of the same entity class, so the overlapping points are considered to be errors. This rule is very useful so that the points do not coincide or duplicate within the same entity class as the light poles. For the "line" entity, the rule called "Must not have dangles" requires that a line entity must touch the lines of the same feature class at both ends. An end that is not connected to another line is called "Node dangle" and therefore it is considered an error. A clear example of this are the streets, although there may be exceptions in dead ends. Another rule to develop, required in topology, and that can be used for both lines and polygons entities is the rule “Must be larger than cluster tolerance”. In this norm, it is necessary that an entity does not collapse during the validation process. If the rule is violated, the original geometry remains intact.
 ### State of the project before GSoC
 Currently, in gvSIG desktop, it is only posible to apply some topological rules regarding an entity that does not contain a null geometry, that each polygon of a polygon layer always contains a point in another layer and that two polygon geometries do not overlap between them. In some of these rules it is still necessary to develop the appopiate actions to be able to apply them.
-### The addition that your project will bring to the software
+### The addition that the project will bring to the software
 With the implementation of new topological rules for vector entities in gvSIG desktop, the capabilities and functionalities of this open source appplication will be increased to validate geometric relationships, or of another nature, of geographic data and correct error derived in the generation of them.
 ### Timeline
 May 6, 2019 - May 27, 2019 (Community Bonding Period)
