@@ -50,7 +50,7 @@ July 28, 2019 - September 01, 2019 (Coding Period)
 [gvSIG 2.4](http://www.gvsig.com/es/productos/gvsig-desktop/descargas)
 
 ### Scripting developer guide
-
+[Scripting documentation](http://downloads.gvsig.org/download/web/es/build/html/scripting_devel_guide/2.4/index.html)
 ### Author
 Héctor Tundidor Hernández
 
