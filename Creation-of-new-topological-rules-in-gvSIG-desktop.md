@@ -33,9 +33,9 @@ The project consists of the creation of three new topological rules in the gvSIG
 ### Proposal
 The proposed proposal can be seen [Project proposal GSoc 2019](https://docs.google.com/document/d/1jLIkcPl5_YxD2wY8ozNhmcVakCdVKx86Rikssx8SOBQ/edit?usp=sharing)
 ### Mentors
-1st mentor: Óscar Martínez
+1st mentor: _Óscar Martínez_
 
-2st mentor: Alfred de Jager
+2st mentor: _Alfred de Jager_
 ### Brief description of idea
 The mathematical foundations covered by the topology are essential in Geographic Information Systems (GIS) to, among other aspects, verify the integrity of spatial information, validate representations and correct possible errors. In this sense, my project will focus on the study and analysis of different topological rules and the appropiate actions in each one of them for its execution as well as its implementation and optimization in the toolbox with some topological functionalities that gvSIG desktop already provides for ensure the quality of geometric data.
 
@@ -104,11 +104,12 @@ Link repository: https://github.com/hecnita/gvsig-gsoc2019-topology
       * Document the rule, actions and code created
       * Weekly report 4
   * Second evaluation period
-    * Week 5 (June 24th - June 30th) --> **_Phase 1 evaluations_**
+    * Week 5 (June 24th - June 30th)
       * Topological rule: Must not have dangles
       * Define the necessary actions or solutions
       * Implement code
       * Weekly report 5
+      * **_Phase 1 evaluations_**
     * Week 6 (July 1st - July 7th)
       * Topological rule: Must not have dangles
       * Define the necessary actions or solutions
@@ -123,11 +124,12 @@ Link repository: https://github.com/hecnita/gvsig-gsoc2019-topology
       * Document the rule, actions and code created
       * Weekly report 8
   * Third evaluation period
-    * Week 9 (July 22nd - July 28th) --> **_Phase 2 evaluations_**
+    * Week 9 (July 22nd - July 28th)
       * Topological rule: Must be larger than cluster tolerance
       * Define the necessary actions or solutions
       * Implement code
       * Weekly report 9
+      * **_Phase 2 evaluations_**
     * Week 10 (July 29th - August 4th)
       * Topological rule: Must be larger than cluster tolerance
       * Define the necessary actions or solutions
@@ -143,5 +145,6 @@ Link repository: https://github.com/hecnita/gvsig-gsoc2019-topology
       * Document the rule, actions and code created
       * Gather all group work in one place
       * Weekly report 12
-    * Week 13 (August 19th - August 25th) --> **_Final work product_ and _Final mentor evaluation_**
-      + Prueba
+    * Week 13 (August 19th - August 25th)
+      * **_Submit Final work product_ and _Final mentor evaluation_**
+      
