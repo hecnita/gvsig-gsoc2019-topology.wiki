@@ -7,8 +7,6 @@ The project consists of the creation of three new topological rules in the gvSIG
   * State of the project before GSoC
   * The addition that the project will bring to the software
   * Timeline
-* Installation gvSIG desktop
-* Scripting developer guide
 * Author
 * Mentors
 * Bonding period report
@@ -119,12 +117,6 @@ May 27, 2019 - August 25th, 2019 (**_Coding Period_**)
       * Weekly report 12
     * Week 13 (August 19th - August 25th)
       * **_Submit Final work product_ and _Final mentor evaluation_**
-
-### Installation gvSIG desktop
-[gvSIG 2.4](http://www.gvsig.com/es/productos/gvsig-desktop/descargas)
-
-### Scripting developer guide
-[Scripting documentation](http://downloads.gvsig.org/download/web/es/build/html/scripting_devel_guide/2.4/index.html)
 ### Author
 Héctor Tundidor Hernández
 
