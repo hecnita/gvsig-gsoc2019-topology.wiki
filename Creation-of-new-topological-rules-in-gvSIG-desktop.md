@@ -2,7 +2,6 @@
 ### Abstract
 The project consists of the creation of three new topological rules in the gvSIG desktop toolbox. These rules are '' Must be disjoint '', "Must not have dangles" and "Must be larger than cluster tolerance" that will help to verify the integrity of the spatial information, validate the representations and correct possible errors of the point, linear and poligonal geometries. Definitely, ensure the quality of geographic data with open source software.
 ### Table of Contents
-* Idea
 * Project proposal
 * Mentors
 * Brief Description of the idea
@@ -30,6 +29,7 @@ The project consists of the creation of three new topological rules in the gvSIG
     * Week 11 (August 5th - August 11th)
     * Week 12 (August 12th - August 18th)
     * Week 13 (August 19th - August 25th) --> **_Final work product_ and _Final mentor evaluation_**
+
 ### Proposal
 The proposed proposal can be seen [Project proposal GSoc 2019](https://docs.google.com/document/d/1jLIkcPl5_YxD2wY8ozNhmcVakCdVKx86Rikssx8SOBQ/edit?usp=sharing)
 ### Mentors
