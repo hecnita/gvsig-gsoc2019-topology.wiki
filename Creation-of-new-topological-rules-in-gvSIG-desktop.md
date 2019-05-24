@@ -165,4 +165,8 @@ Link repository: https://github.com/hecnita/gvsig-gsoc2019-topology
 * [gvSIG blog. "Towards gvSIG 2.5: Topology"](https://blog.gvsig.org/2019/02/12/towards-gvsig-2-5-topology/)
 * [gvSIG Association. Carrera, Mario. gvSIG desktop scripting GeometriesTo2D](https://github.com/gvSIGAssociation/gvsig-desktop-scripting-GeometriesTo2D/blob/1a72ccb9ac00fb749217608bf29fdc26503cdc0c/geometriesTo2D.py)
 * [gvSIG Association. Martínez, Óscar. gvSIG desktop scripting SetZFromRaster](https://github.com/gvSIGAssociation/gvsig-desktop-scripting-SetZFromRaster/blob/f7f4af4803e4c8cf0ded65f771f97a759314e12f/setZFromRaster.py)
+* [gvSIG Association Repository](https://github.com/gvSIGAssociation)
+* [Scripting Tutorial video 1](https://www.youtube.com/watch?v=IviqhKamaqU)
+* [Scripting Tutorial video 2](https://www.youtube.com/watch?v=NmtYhPOMS44&t=1194s)
+* [Scripting Tutorial video 3](https://www.youtube.com/watch?v=NYbH1UCMPsY)
       
