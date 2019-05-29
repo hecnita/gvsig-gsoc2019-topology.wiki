@@ -1,4 +1,3 @@
-### Rule Must not have dangles
 *  _**Rule name:**_
 * _**Description:**_
 * _**Repository:**_
