@@ -1,4 +1,3 @@
-### Rule Must be larger than cluster tolerance
 *  _**Rule name:**_
 * _**Description:**_
 * _**Repository:**_
