@@ -11,6 +11,10 @@ The project consists of the creation of three new topological rules in the gvSIG
 * Mentors
 * Bonding period report
 * Coding period weekly reports
+* Project
+  * Rule _**Must be disjoint**_
+  * Rule _**Must not have dangles**_
+  * Rule _**Must be larger than cluster tolerance**_
 * Relevant documentation
 
 ***
