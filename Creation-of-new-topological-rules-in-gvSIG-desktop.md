@@ -140,6 +140,12 @@ Link repository: https://github.com/hecnita/gvsig-gsoc2019-topology
     * Weekly report 12 (August 12th - August 18th)
     * Weekly report 13 (August 19th - August 25th)
       * **_Final work product_ and _Final mentor evaluation_**
+
+###  Project
+  * Rule [_**Must be disjoint**_](https://github.com/hecnita/gvsig-gsoc2019-topology/wiki/Rule-Must-be-disjoint)
+  * Rule [_**Must not have dangles**_](https://github.com/hecnita/gvsig-gsoc2019-topology/wiki/Rule-Must-not-have-dangles)
+  * Rule [_**Must be larger than cluster tolerance**_](https://github.com/hecnita/gvsig-gsoc2019-topology/wiki/Rule-Must-be-larger-than-cluster-tolerance)
+
 ### Relevant documentation
 * [Download gvSIG desktop](http://www.gvsig.com/es/productos/gvsig-desktop/descargas)
 * [gvSIG Association. Scripting Developer Guide](http://downloads.gvsig.org/download/web/es/build/html/scripting_devel_guide/2.4/index.html)
