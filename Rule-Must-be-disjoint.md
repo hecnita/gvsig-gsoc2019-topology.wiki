@@ -6,4 +6,7 @@
 
   - [ ] Abstract previous analysis
   - [ ] Coding
+  - [ ] Test
+  - [ ] Debug
+  - [ ] Optimization
   - [ ] Documentation
