@@ -1,4 +1,4 @@
-*  _**Rule name:**_
+*  _**Rule name:**_ TopologyRuleMustBeDisjointPoint
 * _**Description:**_
 * _**Repository:**_
 * _**Abstract previous analysis**_
