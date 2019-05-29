@@ -1,4 +1,3 @@
-### Rule Must be disjoint
 *  _**Rule name:**_
 * _**Description:**_
 * _**Repository:**_
