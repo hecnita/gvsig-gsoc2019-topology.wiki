@@ -122,7 +122,7 @@ Link repository: https://github.com/hecnita/gvsig-gsoc2019-topology
 [Bonding period report](https://github.com/hecnita/gvsig-gsoc2019-topology/blob/master/reports/bonding_period_report.pdf)
 ### Coding period weekly reports
   * First evaluation period
-    * Weekly report 1 (May 27th - June 2nd)
+    * Weekly [report 1](https://github.com/hecnita/gvsig-gsoc2019-topology/wiki/Weekly-Report-1) (May 27th - June 2nd)
     * Weekly report 2 (June 3rd - June 9th)
     * Weekly report 3 (June 10th - June 16th)
     * Weekly report 4 (June 17th - June 23rd)
