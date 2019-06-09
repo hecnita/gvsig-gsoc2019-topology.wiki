@@ -10,7 +10,7 @@ _rule repository:_ https://github.com/hecnita/TopologyRuleMustBeDisjointPoint
 
 **What am I going to achieve for next week?**
 
-Next week the plan established in the timeline related to the testing, debugging, optimization and documentation of the rule and actions will not be followed. The main reason is that during the week we had doubts about whether this rule should be applied only to a dataset to avoid duplicate points or develop another rule that collected this functionality in the TopologyRuleMustNotHaveDuplicatesPoint repository. Therefore, during the next few days this rule will be paused and all these issues will be matured until the most appropriate scope of application is defined. In the meantime, I'll start developing the next rule in the list **_Must Not Have Dangles_**.
+Next week the plan established in the timeline related to the testing, debugging, optimization and documentation of the rule and actions will not be followed. The main reason is that during the week we had doubts about whether this rule should be applied only to a dataset to avoid duplicate points or develop another rule that collected this functionality in the **_TopologyRuleMustNotHaveDuplicatesPoint_** repository. Therefore, during the next few days this rule will be paused and all these issues will be matured until the most appropriate scope of application is defined. In the meantime, I'll start developing the next rule in the list **_Must Not Have Dangles_**.
 
 **Is there any blocking issue?**
 
