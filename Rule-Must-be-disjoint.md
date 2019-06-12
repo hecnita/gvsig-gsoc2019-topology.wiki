@@ -1,5 +1,5 @@
 *  _**Rule name:**_ TopologyRuleMustBeDisjointPoint
-* _**Description:**_
+* _**Description:**_ It requires that the points be spatially separated from other points in the same layer, so any point that overlaps is an error. Therefore, this rule is useful to ensure that points are not coincident or duplicate.
 * _**Repository:**_ https://github.com/hecnita/TopologyRuleMustBeDisjointPoint
 * _**Abstract previous analysis and approach to solving the problem**_
    
@@ -14,7 +14,7 @@
 
   - [ ] Abstract previous analysis
   - [ ] Approach to solving the problem
-  - [ ] Repository
+  - [x] Repository
   - [ ] Coding
   - [ ] Test
   - [ ] Debug
