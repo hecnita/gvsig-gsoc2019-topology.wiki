@@ -1,19 +1,26 @@
 *  _**Rule name:**_ TopologyRuleMustBeDisjointPoint
 * _**Description:**_ Requires that points be spatially separated from other points in the same layer, so any point that overlaps is an error. Therefore, this rule is useful to ensure that points are not coincident or duplicate.
 * _**Repository:**_ https://github.com/hecnita/TopologyRuleMustBeDisjointPoint
-* _**Abstract previous analysis and approach to solving the problem**_
+* _**Abstract previous analysis**_
+* _**Approach to solving the problem**_
    
-  The steps followed in the rule development are next:
+  The steps followed in the rule and action development are next:
    * _Input data_. As an input data will be used different layers of points. A first layer that serves to test the code of the rule and actions during its development and other layers with more points entities, closer to reality.
-   * _Algorithm_. DOING
+   * _Algorithm_. The code needed to implement the rule in the topology framework is divided into two files:
+      * **_mustBeDisjointPointRule.py_**. Generically, this class checks whether non-disjoint point entities exist, taking into account whether the dataset to be analyzed has spatial indexes or not.
+
+        In addition, for each point entity to be analyzed, a buffer is created with the tolerance established in the topological plan and it is verified that it is disjoint with the rest of the point entities without buffer in the same layer.
+
+        With these conditions, the topological errors, that is, those non-disjoint entities, would be reported to the error inspector.
+      * **_mustBeDisjointPointRuleFactory.py_**. This class creates the rule must be disjoint and registers it in the framework of topology.
    * _Output data_. As an output, an error report will be obtained in the error inspector of the topology plan, where each record will report an error found in a point entity. A point feature can have more than one error, so more than one record will appear for that entity.
    * _Actions_. To correct the errors, one action will be implemented.
-      * **_deletePointAction_**. This action will eliminate the points that are not spatially separated taking into account the tolerance established in a previous step.
+      * **_deletePointAction.py_**. This action will eliminate the points that are not spatially separated taking into account the tolerance established in a previous step. o do this, the execute method allows to delete those point entities that appear registered in the error inspector.
 
 * _**Tracing**_
 
   - [ ] Abstract previous analysis
-  - [ ] Approach to solving the problem
+  - [x] Approach to solving the problem
   - [x] Repository
   - [x] Coding
   - [ ] Test
