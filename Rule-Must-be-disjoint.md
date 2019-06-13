@@ -15,7 +15,7 @@
       * **_mustBeDisjointPointRuleFactory.py_**. This class creates the rule must be disjoint and registers it in the framework of topology.
    * _Output data_. As an output, an error report will be obtained in the error inspector of the topology plan, where each record will report an error found in a point entity. A point feature can have more than one error, so more than one record will appear for that entity.
    * _Actions_. To correct the errors, one action will be implemented.
-      * **_deletePointAction.py_**. This action will eliminate the points that are not spatially separated taking into account the tolerance established in a previous step. o do this, the execute method allows to delete those point entities that appear registered in the error inspector.
+      * **_deletePointAction.py_**. This action will eliminate the points that are not spatially separated taking into account the tolerance established in a previous step. To do this, the execute method allows to delete those point entities that appear registered in the error inspector.
 
 * _**Tracing**_
 
