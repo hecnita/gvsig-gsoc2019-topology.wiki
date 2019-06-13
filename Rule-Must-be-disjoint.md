@@ -15,7 +15,7 @@
   - [ ] Abstract previous analysis
   - [ ] Approach to solving the problem
   - [x] Repository
-  - [ ] Coding
+  - [x] Coding
   - [ ] Test
   - [ ] Debug
   - [ ] Optimization
