@@ -125,7 +125,7 @@ Link repository: https://github.com/hecnita/gvsig-gsoc2019-topology
   * First evaluation period
     * Weekly [report 1](https://github.com/hecnita/gvsig-gsoc2019-topology/wiki/Weekly-Report-1) (May 27th - June 2nd)
     * Weekly [report 2](https://github.com/hecnita/gvsig-gsoc2019-topology/wiki/Weekly-Report-2) (June 3rd - June 9th)
-    * Weekly report 3 (June 10th - June 16th)
+    * Weekly [report 3](https://github.com/hecnita/gvsig-gsoc2019-topology/wiki/Weekly-Report-3) (June 10th - June 16th)
     * Weekly report 4 (June 17th - June 23rd)
   * Second evaluation period
     * Weekly report 5 (June 24th - June 30th)
