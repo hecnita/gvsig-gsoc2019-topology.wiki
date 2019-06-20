@@ -20,6 +20,8 @@
    * _Output data_. As an output, an error report will be obtained in the error inspector of the topology plan, where each record will report an error found in a point entity. A point feature can have more than one error, so more than one record will appear for that entity.
    * _Actions_. To correct the errors, one action will be implemented.
       * **_deletePointAction.py_**. This action will eliminate the points that are not spatially separated taking into account the tolerance established in a previous step. To do this, the execute method allows to delete those point entities that appear registered in the error inspector.
+   * Test. To test the code during its development a dataset (in shape format) with few points called testPoints has been created. In order to test the code other datasets with other characteristics have been used.
+      * **_well dataset _**. It is a dataset that contains the wells located in Colombia. At first no topological errors were reported despite the fact that there are points that are not disjoint for the established tolerance.
 
 * _**Tracing**_
 
