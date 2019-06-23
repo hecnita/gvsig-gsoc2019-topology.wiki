@@ -6,6 +6,8 @@ _updated wiki:_ https://github.com/hecnita/gvsig-gsoc2019-topology/wiki/Rule-Mus
 
 _rule must be disjoint repository:_ https://github.com/hecnita/TopologyRuleMustBeDisjointPoint
 
+_Java source code bug:_ https://redmine.gvsig.net/redmine/projects/gvsig-desktop/repository/revisions/44298/diff/trunk/org.gvsig.desktop/org.gvsig.desktop.compat.cdc/org.gvsig.fmap.geometry/org.gvsig.fmap.geometry.jts/src/main/java/org/gvsig/fmap/geom/jts/primitive/point/Point3DM.java?utf8=%E2%9C%93&type=sbs
+
 **What am I going to achieve for next week?**
 
 The following week I will continue with the code related to the rule Must not have dangles, from which, I started its study and documentation in the wiki last week.
