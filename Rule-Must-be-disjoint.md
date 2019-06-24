@@ -34,7 +34,5 @@
   - [x] Coding
   - [x] Test
   - [x] Debug
-  - [ ] Optimization
-  - [ ] Documentation
-
-* _**Note**_: Now I am working on the part of the rule code that allows you to use files that do not create spatial indexes automatically.
+  - [x] Optimization
+  - [x] Documentation
