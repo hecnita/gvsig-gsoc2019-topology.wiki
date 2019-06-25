@@ -1,7 +1,11 @@
 *  _**Rule name:**_ TopologyRuleMustNotHaveDanglesLine
 * _**Description:**_ Requires that a line feature must touch line features from the same layer at both ends. An endpoint that is not connected to another line is an error, called dangle, although there are exceptions. Therefore, the anchors or intersections of the linear elements must be solved correctly, based on semantic criteria, such as line direction, and tolerance in each case, so that there are no free ends by overshoot and unsershoot.
 * _**Repository:**_ https://github.com/hecnita/TopologyRuleMustNotHaveDanglesLine
-* _**Abstract previous analysis and approach to solving the problem**_
+* _**Abstract previous analysis**_
+
+    This rule will be applied to a single dataset. gvSIG, already has the spatial indexes integrated in the topology framework. Specifically, it uses the Quad Tree spatial index. This means that, in general, for any shapefile file, spatial indexes will be created automatically. For other table files like H2, postgres, etc, they will not be created automatically. The rule must take this circumstance into account. Also, tolerance must be taken into account so that the rule has some margin or flexibility, as determined by the user. In order to correct dangling nodes by excess and default, different actions are proposed to solve these topological errors. These are extend, trim and snap.
+
+* _**Approach to solving the problem**_
    
   The steps followed in the rule development are next:
    * _Input data_. As an input data will be used different layers of lines. A first layer that serves to test the code of the rule and actions during its development and other layers with more line entities, closer to reality, such as networks of streets, roads and drains.
