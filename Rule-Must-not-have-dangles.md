@@ -9,7 +9,9 @@
    
   The steps followed in the rule development are next:
    * _Input data_. As an input data will be used different layers of lines. A first layer that serves to test the code of the rule and actions during its development and other layers with more line entities, closer to reality, such as networks of streets, roads and drains.
-   * _Algoritmo_. DOING
+   * _Algorithm_. For each line in the dataset, it is checked whether its ends intersect with another line in the dataset (including itself). If it does not intersect with any of them, it is considered an error.
+To implement this rule, the check method for feature is invoked. In the case of spatial indexes, an extreme is obtained from the geometry of said feature and checked if it intersects with any of the dataset filtered lines. If it does not intersect, the endpoint is added to the error report so that the dangle node can be displayed. This process is repeated with the other line endpoint of said feature.
+To check if the line intersects with itself, the line is cloned, an end segment is deleted and it is checked if the cloned line intersects with the deleted segment end. The operation is repeated for the other line end.
    * _Output data_. As an output, an error report will be obtained in the error inspector of the topology plan, where each record will report an error found in a line entity. A line feature can have more than one error, so more than one record will appear for that entity.
    * _Actions_. To correct the errors, three actions will be implemented.
       * **_ExtendAction_**. This action will extend the dangling end of line features if they fix to other line features within a given distance. If no feature is found, the feature will not extend and the error of feature remain on the Topology plan error inspector.
@@ -17,10 +19,10 @@
       * **_SnapAction_**. This action will snap dangling line features to the nearest line feature within a given distance. If no line feature is found, the line will not be snapped. First, they will try to snap endpoints  to the vertices, and secondly to the Edge of line features.
 * _**Tracing**_
 
-  - [ ] Abstract previous analysis
-  - [ ] Approach to solving the problem
+  - [x] Abstract previous analysis
+  - [x] Approach to solving the problem
   - [x] Repository
-  - [ ] Coding
+  - [x] Coding
   - [ ] Test
   - [ ] Debug
   - [ ] Optimization
