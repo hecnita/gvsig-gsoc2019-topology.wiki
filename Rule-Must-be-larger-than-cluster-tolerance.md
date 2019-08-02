@@ -3,7 +3,7 @@
 * _**Repository:**_
 * _**Abstract previous analysis**_
 
-This rule will be applied to a single dataset. gvSIG, already has the spatial indexes integrated in the topology framework. Specifically, it uses the Quad Tree spatial index. This means that, in general, for any shapefile file, spatial indexes will be created automatically. For other table files like H2, postgres, etc, they will not be created automatically. The rule must take this circumstance into account. Also, tolerance must be taken into account so that the rule has some margin or flexibility, as determined by the user. In order to correct the features, an action is proposed that solves these topological errors and that consists in deleting the entire feature.
+  This rule will be applied to a single dataset. gvSIG, already has the spatial indexes integrated in the topology framework. Specifically, it uses the Quad Tree spatial index. This means that, in general, for any shapefile file, spatial indexes will be created automatically. For other table files like H2, postgres, etc, they will not be created automatically. The rule must take this circumstance into account. Also, tolerance must be taken into account so that the rule has some margin or flexibility, as determined by the user. In order to correct the features, an action is proposed that solves these topological errors and that consists in deleting the entire feature.
 * _**Approach to solving the problem**_
 
   The steps followed in the rule development are next:
