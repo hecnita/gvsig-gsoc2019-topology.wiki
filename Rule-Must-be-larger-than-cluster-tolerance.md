@@ -19,5 +19,10 @@
 * _**Tracing**_
 
   - [ ] Abstract previous analysis
+  - [x] Approach to solving the problem
+  - [ ] Repository
   - [ ] Coding
+  - [ ] Test
+  - [ ] Debug
+  - [ ] Optimization
   - [ ] Documentation
