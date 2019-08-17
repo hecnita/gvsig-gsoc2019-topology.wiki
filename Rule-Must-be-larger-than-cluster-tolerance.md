@@ -31,5 +31,5 @@
   - [x] Coding
   - [x] Test
   - [x] Debug
-  - [ ] Optimization
-  - [ ] Documentation
+  - [x] Optimization
+  - [x] Documentation
