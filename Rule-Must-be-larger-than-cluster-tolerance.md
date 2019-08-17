@@ -23,8 +23,8 @@
   - [x] Abstract previous analysis
   - [x] Approach to solving the problem
   - [x] Repository
-  - [ ] Coding
-  - [ ] Test
-  - [ ] Debug
+  - [x] Coding
+  - [x] Test
+  - [x] Debug
   - [ ] Optimization
   - [ ] Documentation
