@@ -21,7 +21,7 @@
 
       * **_deletePointsAction_**. This action modifies polygon and line features whose points collapse during the validation process bassed on the topology's tolerance. This action can be applied to one or more Must Be Larger Than Cluster Tolerance errors.
 
-        To implement the action code, it goes through the features vertices with error and the vertices that do not violate the rule are added to an empty geometry. When a vertex is found that violates the rule, it is not added to the empty geometry and will not add any more until it finds another vertex whose distance from the last valid vertex is above the tolerance set by the user.
+        To implement the action code, it goes through the features vertices with error and the vertices that do not violate the rule are added to an the same type empty geometry as the feature in question. When a vertex is found that violates the rule, it is not added to the empty geometry and will not add any more until it finds another vertex whose distance from the last valid vertex is above the tolerance set by the user.
 
 * _**Tracing**_
 
