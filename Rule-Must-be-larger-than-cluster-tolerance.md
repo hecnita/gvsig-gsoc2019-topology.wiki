@@ -3,7 +3,7 @@
 * _**Repository:**_ https://github.com/hecnita/TopologyRuleMustBeLargerThanClusterTolerance
 * _**Abstract previous analysis**_ 
 
-  This rule will be applied to a single dataset. Tolerance must be taken into account so that the rule has some margin or flexibility, as determined by the user. In order to correct the features, an action is proposed that solves these topological errors and that consists in deleting the entire feature.
+  This rule will be applied to a single dataset. Tolerance must be taken into account so that the rule has some margin or flexibility, as determined by the user. In order to correct the features, two actions are proposed that solves these topological errors and consists in deleting the entire feature and modifying the entities whose points are marked as error. The rule is also able to detect these errors for multipart geometries.
 * _**Approach to solving the problem**_
 
   The steps followed in the rule development are next:
@@ -15,9 +15,14 @@
    * _Output data_. As an output, an error report will be obtained in the error inspector of the topology plan, where each record will report an error found in a line or polygon feature.
 
    * _Actions_. To correct the errors, one action will be implemented.
-      * **_deleteAction_**. This action will remove polygon and line features that collapse during the validate process bassed on the topology's tolerance.
+      * **_deleteFeatureAction_**. This action will remove polygon and line features that collapse during the validate process bassed on the topology's tolerance. This action can be applied to one or more Must Be Larger Than Cluster Tolerance errors.
 
         To implement the action code, the feature marked as error is deleted.
+
+      * **_deletePointsAction_**. This action modifies polygon and line features whose points collapse during the validation process bassed on the topology's tolerance. This action can be applied to one or more Must Be Larger Than Cluster Tolerance errors.
+
+        To implement the action code, it goes through the features vertices with error and the vertices that do not violate the rule are added to an empty geometry. When a vertex is found that violates the rule, it is not added to the empty geometry and will not add any more until it finds another vertex whose distance from the last valid vertex is above the tolerance set by the user.
+
 * _**Tracing**_
 
   - [x] Abstract previous analysis
