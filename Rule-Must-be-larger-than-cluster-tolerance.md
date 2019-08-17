@@ -1,5 +1,5 @@
 *  _**Rule name:**_ TopologyRuleMustBeLargerThanClusterTolerance
-* _**Description:**_ Requires that a feature does not collapse during a validate process and applies to all line and polygon features. In other words, the vertices of each feature of these types of geometries must be spaced a distance larger than the tolerance established by the user in the topological plan rule. Vertices that fall within the tolerance are defined as coincident and are snnaped together. This rule is mandatory for all topology.
+* _**Description:**_ Requires that a feature does not collapse during a validate process and applies to all line and polygon features. In other words, the vertices of each feature of these types of geometries must be spaced a distance larger than the tolerance established by the user in the topological plan rule. Vertices that fall within the tolerance are considered errors, and therefore, defined as coincident. This rule is mandatory for all topology.
 * _**Repository:**_ https://github.com/hecnita/TopologyRuleMustBeLargerThanClusterTolerance
 * _**Abstract previous analysis**_ 
 
@@ -12,7 +12,7 @@
 
       To implement this rule, the check method for feature is invoked. In the case of spatial indexes, the geometry's vertices of said feature are traversed and it is verified if the distance between them is larger than the tolerance. When a distance between vertices less than the tolerance is detected, the entire geometry is marked as an error.
 
-   * _Output data_. As an output, an error report will be obtained in the error inspector of the topology plan, where each record will report the vertices that violate the rule, and that are considered errors, found in a line or polygon feature.
+   * _Output data_. As an output, an error report will be obtained in the error plan topology inspector, where each record will report the vertices that violate the rule, and that are considered errors, found in a line or polygon feature.
 
    * _Actions_. To correct the errors, one action will be implemented.
       * **_deleteFeatureAction_**. This action will remove polygon and line features that collapse during the validate process bassed on the topology's tolerance. This action can be applied to one or more Must Be Larger Than Cluster Tolerance errors.
