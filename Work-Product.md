@@ -1,7 +1,11 @@
 ## Work product GSoC 2019
 ### Description
+...
 ### Project wiki
 https://github.com/hecnita/gvsig-gsoc2019-topology/wiki/Creation-of-new-topological-rules-in-gvSIG-desktop
+
+### Project Status
+...
 
 ### Rules documentation
 * [Must Be Disjoint](https://github.com/hecnita/gvsig-gsoc2019-topology/wiki/Rule-Must-be-disjoint)
@@ -17,3 +21,6 @@ https://github.com/hecnita/gvsig-gsoc2019-topology/wiki/Creation-of-new-topologi
 * Must Be Larger Than Cluster Tolerance
   * [Clone Repository](https://github.com/hecnita/TopologyRuleMustBeLargerThanClusterTolerance)
   * [Source Repository](https://github.com/gvsig-sandbox/TopologyRuleMustBeLargerThanClusterTolerance)
+
+### Packaged rules
+...
