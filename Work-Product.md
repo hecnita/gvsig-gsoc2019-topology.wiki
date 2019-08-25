@@ -1,6 +1,8 @@
 ## Work product GSoC 2019
+
 ### Description
-...
+New topological rules have been developed in the topology framework provided by the gvSIG desktop application. Rules objective is to model spatial relationships that verify the integrity of the spatial information, validate the representations and correct possible errors. Specifically, the rules developed are _Must Be Disjoint_, _Must Not Have Dangles_ and _Must Be Larger Than Cluster Tolerance_. In addition to the rule itself, in each of them, different actions have been implemented that solve errors found in those geometries that do not meet with the rule.
+
 ### Project wiki
 https://github.com/hecnita/gvsig-gsoc2019-topology/wiki/Creation-of-new-topological-rules-in-gvSIG-desktop
 
