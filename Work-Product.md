@@ -4,7 +4,7 @@
 New topological rules have been developed in the topology framework provided by the gvSIG desktop application. Rules objective is to model spatial relationships that verify the integrity of the spatial information, validate the representations and correct possible errors. Specifically, the rules developed are _Must Be Disjoint_, _Must Not Have Dangles_ and _Must Be Larger Than Cluster Tolerance_. In addition to the rule itself, in each of them, different actions have been implemented that solve errors found in those geometries that do not meet with the rule.
 
 ### Project wiki
-https://github.com/hecnita/gvsig-gsoc2019-topology/wiki/Creation-of-new-topological-rules-in-gvSIG-desktop
+Project description can be seen [here](https://github.com/hecnita/gvsig-gsoc2019-topology/wiki/Creation-of-new-topological-rules-in-gvSIG-desktop)
 
 ### Project Status
 The three topological rules have been integrated into the gvSIG topology framework and work correctly for the cases exposed in the test files. Although a small part related to data sets in which spatial indexes cannot be created automatically is not finished in the rules code, they can be applied to these data sets as well. This code dichotomy related to spatial indexes has been removed in the must be larger than cluster tolerance rule code.
