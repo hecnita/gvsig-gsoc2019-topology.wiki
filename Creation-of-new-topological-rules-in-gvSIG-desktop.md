@@ -138,7 +138,7 @@ Link repository: https://github.com/hecnita/gvsig-gsoc2019-topology
     * Weekly [report 10](https://github.com/hecnita/gvsig-gsoc2019-topology/wiki/Weekly-Report-10) (July 29th - August 4th)
     * Weekly [report 11](https://github.com/hecnita/gvsig-gsoc2019-topology/wiki/Weekly-Report-11) (August 5th - August 11th)
     * Weekly [report 12](https://github.com/hecnita/gvsig-gsoc2019-topology/wiki/Weekly-Report-12) (August 12th - August 18th)
-    * Final report (August 19th - August 25th)
+    * Final [report](https://github.com/hecnita/gvsig-gsoc2019-topology/wiki/Final-Report) (August 19th - August 25th)
       * **_Final work product_ and _Final mentor evaluation_**
 
 ###  Project
