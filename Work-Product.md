@@ -29,4 +29,6 @@ On the other hand, and due to a gvSIG bug that does not allow updating the geome
   * [gvSIG source Repository](https://github.com/gvsig-sandbox/TopologyRuleMustBeLargerThanClusterTolerance)
 
 ### Packaged rules
-...
+* [Must Be Disjoint Rule Release](https://github.com/hecnita/TopologyRuleMustBeDisjointPoint/releases)
+* [Must Not Have Dangles Rule Release](https://github.com/hecnita/TopologyRuleMustNotHaveDanglesLine/releases)
+* [Must Be Larger Than Cluster Tolerance Rule Release](https://github.com/hecnita/TopologyRuleMustBeLargerThanClusterTolerance/releases)
