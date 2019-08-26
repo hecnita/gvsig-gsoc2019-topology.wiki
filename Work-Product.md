@@ -20,13 +20,18 @@ On the other hand, and due to a gvSIG bug that does not allow updating the geome
 ### Rules repositories
 * Must Be Disjoint
   * [Clone repository](https://github.com/hecnita/TopologyRuleMustBeDisjointPoint)
-  * [gvSIG source Repository](https://github.com/gvsig-sandbox/TopologyRuleMustBeDisjointPoint)
+  * [Pull request to gvSIG source Repository](https://github.com/gvsig-sandbox/TopologyRuleMustBeDisjointPoint)
 * Must Not Have Dangles
   * [Clone Repository](https://github.com/hecnita/TopologyRuleMustNotHaveDanglesLine)
-  * [gvSIG source Repository](https://github.com/gvsig-sandbox/TopologyRuleMustNotHaveDanglesLine)
+  * [Pull request to gvSIG source Repository](https://github.com/gvsig-sandbox/TopologyRuleMustNotHaveDanglesLine)
 * Must Be Larger Than Cluster Tolerance
   * [Clone Repository](https://github.com/hecnita/TopologyRuleMustBeLargerThanClusterTolerance)
-  * [gvSIG source Repository](https://github.com/gvsig-sandbox/TopologyRuleMustBeLargerThanClusterTolerance)
+  * [Pull request to gvSIG source Repository](https://github.com/gvsig-sandbox/TopologyRuleMustBeLargerThanClusterTolerance)
+
+### Last GSoC 2019 Commits
+* [Must be Disjoint Rule](https://github.com/hecnita/TopologyRuleMustBeDisjointPoint/commit/73faef953f23d20a88fcc261b4aa51075e05306f)
+* [Must Not Have Dangles Rule](https://github.com/hecnita/TopologyRuleMustNotHaveDanglesLine/commit/3f26bba25b3dedd697b9d91a4ee5c783f53d64bf)
+* [Must Be Larger Than Cluster Tolerance](https://github.com/hecnita/TopologyRuleMustBeLargerThanClusterTolerance/commit/ddf7deef47c1ded432b2cd8531364fd8c6c12198)
 
 ### Packaged rules
 * [Must Be Disjoint Rule Release](https://github.com/hecnita/TopologyRuleMustBeDisjointPoint/releases)
