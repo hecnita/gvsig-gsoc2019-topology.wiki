@@ -19,7 +19,11 @@ To check if the line intersects with itself, the line is cloned, an end segment 
 
         To implement the action code, the slope of the last line segment to be extended is obtained and together with the distance given as input data, a new vertex is calculated from the dangle node by trigonometry. With this new vertex and the dangling node a segment is created and it is checked if it intersects with the rest of the dataset lines. If it intersects more than once you get the nearest intersection point that will be the necessary vertex to extend the line. In the case that the user enters a value of 0 for the distance, it is necessary to set a very large value. Therefore, the diagonal of the envelope of the dataset is calculated and it is assign as value for the distance.
       * **_TrimAction_**. This action will trim dangling line features if a point of intersection is found within a given distance, otherwise the feature will not be trimmed.
+
+        The idea to implement the action code is to calculate what linear geometries intersect with the line to be trim within a distance given by the user, stay with the closest one, calculate the intersection point to fix the extreme vertex and trim the original geometry
       * **_SnapAction_**. This action will snap dangling line features to the nearest line feature within a given distance. If no line feature is found, the line will not be snapped. First, they will try to snap endpoints  to the vertices, and secondly to the Edge of line features.
+
+        To implement the rule code, the closest geometry is obtained from the error vertex of the line to snap. Similarly, the process is repeated to find the closest segment of the closest geometry from the error vertex. Once this segment have been obtained, the error vertex will first snap with its extremes if the distance to them is less than the distance established by the user and if it is not possible try to snap perpendicular to the segment if its distance is less than the one defined by the user. In the latter case, the intersection point is obtained by previously calculating the straight equations.
 * _**Tracing**_
 
   - [x] Abstract previous analysis
