@@ -37,3 +37,6 @@ On the other hand, and due to a gvSIG bug that does not allow updating the geome
 * [Must Be Disjoint Rule Release](https://github.com/hecnita/TopologyRuleMustBeDisjointPoint/releases)
 * [Must Not Have Dangles Rule Release](https://github.com/hecnita/TopologyRuleMustNotHaveDanglesLine/releases)
 * [Must Be Larger Than Cluster Tolerance Rule Release](https://github.com/hecnita/TopologyRuleMustBeLargerThanClusterTolerance/releases)
+
+### Getting started
+The steps to perform the installation process and the implementation of the gvSIG topology framework can be seen in this [document](https://docs.google.com/document/d/1th0CVKOr918ltBI9czTJsRKAYSGnY6xpiY1R2415QMU/edit).
