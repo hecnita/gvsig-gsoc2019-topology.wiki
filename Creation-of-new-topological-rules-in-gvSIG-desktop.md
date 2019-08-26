@@ -15,7 +15,6 @@ The project consists of the creation of three new topological rules in the gvSIG
   * Rule _**Must be disjoint**_
   * Rule _**Must not have dangles**_
   * Rule _**Must be larger than cluster tolerance**_
-  * Rule _**Must not have duplicates**_
 * Relevant documentation
 
 ***
@@ -146,7 +145,6 @@ Link repository: https://github.com/hecnita/gvsig-gsoc2019-topology
   * Rule [_**Must be disjoint**_](https://github.com/hecnita/gvsig-gsoc2019-topology/wiki/Rule-Must-be-disjoint)
   * Rule [_**Must not have dangles**_](https://github.com/hecnita/gvsig-gsoc2019-topology/wiki/Rule-Must-not-have-dangles)
   * Rule [_**Must be larger than cluster tolerance**_](https://github.com/hecnita/gvsig-gsoc2019-topology/wiki/Rule-Must-be-larger-than-cluster-tolerance)
-  * Rule [_**Must not have duplicates**_](https://github.com/hecnita/gvsig-gsoc2019-topology/wiki/Rule-Must-Not-Have-Duplicates)
 
 ### Relevant documentation
 * [Download gvSIG desktop](http://www.gvsig.com/es/productos/gvsig-desktop/descargas)
