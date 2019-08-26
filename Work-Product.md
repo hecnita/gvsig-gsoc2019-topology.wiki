@@ -33,7 +33,7 @@ On the other hand, and due to a gvSIG bug that does not allow updating the geome
 * [Must Not Have Dangles Rule](https://github.com/hecnita/TopologyRuleMustNotHaveDanglesLine/commit/3f26bba25b3dedd697b9d91a4ee5c783f53d64bf)
 * [Must Be Larger Than Cluster Tolerance](https://github.com/hecnita/TopologyRuleMustBeLargerThanClusterTolerance/commit/ddf7deef47c1ded432b2cd8531364fd8c6c12198)
 
-### Packaged rules
+### Download packaged rules
 * [Must Be Disjoint Rule Release](https://github.com/hecnita/TopologyRuleMustBeDisjointPoint/releases)
 * [Must Not Have Dangles Rule Release](https://github.com/hecnita/TopologyRuleMustNotHaveDanglesLine/releases)
 * [Must Be Larger Than Cluster Tolerance Rule Release](https://github.com/hecnita/TopologyRuleMustBeLargerThanClusterTolerance/releases)
