@@ -26,7 +26,7 @@ To check if the line intersects with itself, the line is cloned, an end segment 
   - [x] Approach to solving the problem
   - [x] Repository
   - [x] Coding
-  - [ ] Test
+  - [x] Test
   - [x] Debug
-  - [ ] Optimization
-  - [ ] Documentation
+  - [x] Optimization
+  - [x] Documentation
