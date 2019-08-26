@@ -48,18 +48,27 @@ The gvSIG topological framework development project is still underway and there 
 Please test my code following instructions [here](https://github.com/hecnita/gvsig-gsoc2019-topology/wiki/Work-Product)
 
 **_Code Documentation_**
+
 - [Must Be Disjoint Rule](https://github.com/hecnita/gvsig-gsoc2019-topology/wiki/Rule-Must-be-disjoint)
 - [Must Not Have Dangles](https://github.com/hecnita/gvsig-gsoc2019-topology/wiki/Rule-Must-not-have-dangles)
 - [Must Be Larger Than Cluster Tolerance Rule](https://github.com/hecnita/gvsig-gsoc2019-topology/wiki/Rule-Must-be-larger-than-cluster-tolerance)
+
 **_Pull Requests_**
+
 - [Must Be Disjoint Rule](https://github.com/gvsig-sandbox/TopologyRuleMustBeDisjointPoint)
 - [Must Not Have Dangles Rule](https://github.com/gvsig-sandbox/TopologyRuleMustNotHaveDanglesLine)
 - [Must Be Larger Than Cluster Tolerance Rule](https://github.com/gvsig-sandbox/TopologyRuleMustBeLargerThanClusterTolerance)
+
 **_Last GSoC 2019 commits_**
+
 - [Must Be DIsjoint Rule](https://github.com/hecnita/TopologyRuleMustBeDisjointPoint/commit/73faef953f23d20a88fcc261b4aa51075e05306f)
 - [Must Not Have Dangles](https://github.com/hecnita/TopologyRuleMustNotHaveDanglesLine/commit/3f26bba25b3dedd697b9d91a4ee5c783f53d64bf)
 - [Must Be Larger Than Cluster Tolerance](https://github.com/hecnita/TopologyRuleMustBeLargerThanClusterTolerance/commit/ddf7deef47c1ded432b2cd8531364fd8c6c12198)
+
 **_Project Documentation (Wiki Page)_**
+
 [Wiki Page](https://github.com/hecnita/gvsig-gsoc2019-topology/wiki/Creation-of-new-topological-rules-in-gvSIG-desktop)
+
 **_Project sample_**
+
 [Image](https://github.com/hecnita/gvsig-gsoc2019-topology/blob/master/images/image.png)
